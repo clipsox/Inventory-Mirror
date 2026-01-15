@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Inventory-Mirror/static/css/main.5e818923.css",
+    "main.js": "/Inventory-Mirror/static/js/main.aa5bf5b5.js",
+    "static/js/453.56a7587c.chunk.js": "/Inventory-Mirror/static/js/453.56a7587c.chunk.js",
+    "index.html": "/Inventory-Mirror/index.html",
+    "main.5e818923.css.map": "/Inventory-Mirror/static/css/main.5e818923.css.map",
+    "main.aa5bf5b5.js.map": "/Inventory-Mirror/static/js/main.aa5bf5b5.js.map",
+    "453.56a7587c.chunk.js.map": "/Inventory-Mirror/static/js/453.56a7587c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5e818923.css",
+    "static/js/main.aa5bf5b5.js"
+  ]
+}
